@@ -16,6 +16,8 @@
 		A5915DC2277EE96800D94B4D /* CloudKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A5915DC1277EE96800D94B4D /* CloudKit.framework */; };
 		A5915DC5277EEC5B00D94B4D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5915DC4277EEC5B00D94B4D /* HomeView.swift */; };
 		A5915DC7277EEC6D00D94B4D /* ProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5915DC6277EEC6D00D94B4D /* ProjectsView.swift */; };
+		A5915DC9277EECFF00D94B4D /* Item-CoreDataHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5915DC8277EECFF00D94B4D /* Item-CoreDataHelpers.swift */; };
+		A5915DCB277EED1500D94B4D /* Project-CoreDataHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5915DCA277EED1500D94B4D /* Project-CoreDataHelpers.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,6 +33,8 @@
 		A5915DC3277EEB9C00D94B4D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		A5915DC4277EEC5B00D94B4D /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		A5915DC6277EEC6D00D94B4D /* ProjectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectsView.swift; sourceTree = "<group>"; };
+		A5915DC8277EECFF00D94B4D /* Item-CoreDataHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Item-CoreDataHelpers.swift"; sourceTree = "<group>"; };
+		A5915DCA277EED1500D94B4D /* Project-CoreDataHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Project-CoreDataHelpers.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -69,6 +73,8 @@
 				A5915DBF277EE92500D94B4D /* TaskTime.entitlements */,
 				A502CE9C277C5D390025BE75 /* TaskTimeApp.swift */,
 				A502CE9E277C5D390025BE75 /* ContentView.swift */,
+				A5915DC8277EECFF00D94B4D /* Item-CoreDataHelpers.swift */,
+				A5915DCA277EED1500D94B4D /* Project-CoreDataHelpers.swift */,
 				A5915DC4277EEC5B00D94B4D /* HomeView.swift */,
 				A5915DC6277EEC6D00D94B4D /* ProjectsView.swift */,
 				A5915DBA277EE6BB00D94B4D /* DataController.swift */,
@@ -167,10 +173,12 @@
 			files = (
 				A5915DC7277EEC6D00D94B4D /* ProjectsView.swift in Sources */,
 				A502CE9F277C5D390025BE75 /* ContentView.swift in Sources */,
+				A5915DCB277EED1500D94B4D /* Project-CoreDataHelpers.swift in Sources */,
 				A5915DBB277EE6BB00D94B4D /* DataController.swift in Sources */,
 				A5915DBE277EE6D200D94B4D /* Main.xcdatamodeld in Sources */,
 				A5915DC5277EEC5B00D94B4D /* HomeView.swift in Sources */,
 				A502CE9D277C5D390025BE75 /* TaskTimeApp.swift in Sources */,
+				A5915DC9277EECFF00D94B4D /* Item-CoreDataHelpers.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
