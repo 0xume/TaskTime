@@ -11,6 +11,9 @@
 		A502CE9F277C5D390025BE75 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A502CE9E277C5D390025BE75 /* ContentView.swift */; };
 		A502CEA1277C5D3C0025BE75 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A502CEA0277C5D3C0025BE75 /* Assets.xcassets */; };
 		A502CEA4277C5D3C0025BE75 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A502CEA3277C5D3C0025BE75 /* Preview Assets.xcassets */; };
+		A541D805278177C7003D59B4 /* EditItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A541D804278177C7003D59B4 /* EditItemView.swift */; };
+		A541D80727817C4C003D59B4 /* ItemRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A541D80627817C4C003D59B4 /* ItemRowView.swift */; };
+		A541D80927817E99003D59B4 /* Binding-OnChange.swift in Sources */ = {isa = PBXBuildFile; fileRef = A541D80827817E99003D59B4 /* Binding-OnChange.swift */; };
 		A5915DBB277EE6BB00D94B4D /* DataController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5915DBA277EE6BB00D94B4D /* DataController.swift */; };
 		A5915DBE277EE6D200D94B4D /* Main.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = A5915DBC277EE6D200D94B4D /* Main.xcdatamodeld */; };
 		A5915DC2277EE96800D94B4D /* CloudKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A5915DC1277EE96800D94B4D /* CloudKit.framework */; };
@@ -26,6 +29,9 @@
 		A502CE9E277C5D390025BE75 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A502CEA0277C5D3C0025BE75 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A502CEA3277C5D3C0025BE75 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A541D804278177C7003D59B4 /* EditItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditItemView.swift; sourceTree = "<group>"; };
+		A541D80627817C4C003D59B4 /* ItemRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemRowView.swift; sourceTree = "<group>"; };
+		A541D80827817E99003D59B4 /* Binding-OnChange.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Binding-OnChange.swift"; sourceTree = "<group>"; };
 		A5915DBA277EE6BB00D94B4D /* DataController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataController.swift; sourceTree = "<group>"; };
 		A5915DBD277EE6D200D94B4D /* Main.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Main.xcdatamodel; sourceTree = "<group>"; };
 		A5915DBF277EE92500D94B4D /* TaskTime.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TaskTime.entitlements; sourceTree = "<group>"; };
@@ -73,10 +79,13 @@
 				A5915DBF277EE92500D94B4D /* TaskTime.entitlements */,
 				A502CE9C277C5D390025BE75 /* TaskTimeApp.swift */,
 				A502CE9E277C5D390025BE75 /* ContentView.swift */,
+				A541D804278177C7003D59B4 /* EditItemView.swift */,
+				A541D80827817E99003D59B4 /* Binding-OnChange.swift */,
 				A5915DC8277EECFF00D94B4D /* Item-CoreDataHelpers.swift */,
 				A5915DCA277EED1500D94B4D /* Project-CoreDataHelpers.swift */,
 				A5915DC4277EEC5B00D94B4D /* HomeView.swift */,
 				A5915DC6277EEC6D00D94B4D /* ProjectsView.swift */,
+				A541D80627817C4C003D59B4 /* ItemRowView.swift */,
 				A5915DBA277EE6BB00D94B4D /* DataController.swift */,
 				A5915DBC277EE6D200D94B4D /* Main.xcdatamodeld */,
 				A502CEA0277C5D3C0025BE75 /* Assets.xcassets */,
@@ -175,10 +184,13 @@
 				A502CE9F277C5D390025BE75 /* ContentView.swift in Sources */,
 				A5915DCB277EED1500D94B4D /* Project-CoreDataHelpers.swift in Sources */,
 				A5915DBB277EE6BB00D94B4D /* DataController.swift in Sources */,
+				A541D80727817C4C003D59B4 /* ItemRowView.swift in Sources */,
 				A5915DBE277EE6D200D94B4D /* Main.xcdatamodeld in Sources */,
+				A541D80927817E99003D59B4 /* Binding-OnChange.swift in Sources */,
 				A5915DC5277EEC5B00D94B4D /* HomeView.swift in Sources */,
 				A502CE9D277C5D390025BE75 /* TaskTimeApp.swift in Sources */,
 				A5915DC9277EECFF00D94B4D /* Item-CoreDataHelpers.swift in Sources */,
+				A541D805278177C7003D59B4 /* EditItemView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
