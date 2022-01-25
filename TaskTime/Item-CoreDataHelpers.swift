@@ -8,6 +8,10 @@
 import Foundation
 
 extension Item {
+    enum SortOrder {
+        case optimazed, title, creationDate
+    }
+
     var itemTitle: String {
         title ?? ""
     }
@@ -31,4 +35,5 @@ extension Item {
         item.creationDate = Date()
         return item
     }
+    
 }
