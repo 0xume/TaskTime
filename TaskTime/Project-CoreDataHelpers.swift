@@ -77,13 +77,6 @@ extension Project {
         case .creationDate:
             return projectItems.sorted(by: \Item.itemCreationDate)
         }
-        
-//        guard let sortDescriptor = sortDescriptor else {
-//            return project.projectItemsDefaultSorted
-//        }
-//
-//        return project.projectItems.sorted(by: sortDescriptor)
-
     }
 }
 
