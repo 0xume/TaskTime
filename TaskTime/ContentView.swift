@@ -9,7 +9,7 @@ import SwiftUI
 
 struct ContentView: View {
     @SceneStorage("selectedView") var selecredView: String?
-    
+
     var body: some View {
         TabView(selection: $selecredView) {
             HomeView()
@@ -32,7 +32,7 @@ struct ContentView: View {
                     Image(systemName: "checkmark")
                     Text("Closed")
                 }
-            
+
             AwardsView()
                 .tag(AwardsView.tag)
                 .tabItem {

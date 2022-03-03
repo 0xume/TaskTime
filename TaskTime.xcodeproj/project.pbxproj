@@ -12,10 +12,16 @@
 		A502CE9F277C5D390025BE75 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A502CE9E277C5D390025BE75 /* ContentView.swift */; };
 		A502CEA1277C5D3C0025BE75 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A502CEA0277C5D3C0025BE75 /* Assets.xcassets */; };
 		A502CEA4277C5D3C0025BE75 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A502CEA3277C5D3C0025BE75 /* Preview Assets.xcassets */; };
+		A51A3F7327AFA00B00A5072C /* ItemListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51A3F7227AFA00B00A5072C /* ItemListView.swift */; };
+		A51A3F7527AFA0E400A5072C /* ProjectSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51A3F7427AFA0E400A5072C /* ProjectSummaryView.swift */; };
 		A521CDDC2786ADF300377E32 /* EditProjectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A521CDDB2786ADF300377E32 /* EditProjectView.swift */; };
+		A540864A27A780BE007DD140 /* Color-Additions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A540864927A780BE007DD140 /* Color-Additions.swift */; };
 		A541D805278177C7003D59B4 /* EditItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A541D804278177C7003D59B4 /* EditItemView.swift */; };
 		A541D80727817C4C003D59B4 /* ItemRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A541D80627817C4C003D59B4 /* ItemRowView.swift */; };
 		A541D80927817E99003D59B4 /* Binding-OnChange.swift in Sources */ = {isa = PBXBuildFile; fileRef = A541D80827817E99003D59B4 /* Binding-OnChange.swift */; };
+		A590E18727A2B4CA0040E878 /* Bundle-Decodable.swift in Sources */ = {isa = PBXBuildFile; fileRef = A590E18627A2B4CA0040E878 /* Bundle-Decodable.swift */; };
+		A590E18927A2D8C10040E878 /* Award.swift in Sources */ = {isa = PBXBuildFile; fileRef = A590E18827A2D8C10040E878 /* Award.swift */; };
+		A590E18B27A2DA120040E878 /* AwardsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A590E18A27A2DA120040E878 /* AwardsView.swift */; };
 		A5915DBB277EE6BB00D94B4D /* DataController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5915DBA277EE6BB00D94B4D /* DataController.swift */; };
 		A5915DBE277EE6D200D94B4D /* Main.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = A5915DBC277EE6D200D94B4D /* Main.xcdatamodeld */; };
 		A5915DC2277EE96800D94B4D /* CloudKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A5915DC1277EE96800D94B4D /* CloudKit.framework */; };
@@ -23,6 +29,10 @@
 		A5915DC7277EEC6D00D94B4D /* ProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5915DC6277EEC6D00D94B4D /* ProjectsView.swift */; };
 		A5915DC9277EECFF00D94B4D /* Item-CoreDataHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5915DC8277EECFF00D94B4D /* Item-CoreDataHelpers.swift */; };
 		A5915DCB277EED1500D94B4D /* Project-CoreDataHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5915DCA277EED1500D94B4D /* Project-CoreDataHelpers.swift */; };
+		A5B34C0C27AAA81D00046B78 /* Localizable.stringsdict in Resources */ = {isa = PBXBuildFile; fileRef = A5B34C0B27AAA81D00046B78 /* Localizable.stringsdict */; };
+		A5B34C0F27AAAC1E00046B78 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A5B34C0D27AAAC1E00046B78 /* Localizable.strings */; };
+		A5B34C1327AAAD6800046B78 /* Localizable.stringsdict in Resources */ = {isa = PBXBuildFile; fileRef = A5B34C1127AAAD6800046B78 /* Localizable.stringsdict */; };
+		A5E3821227A044D100255741 /* SelectSomethingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5E3821127A044D100255741 /* SelectSomethingView.swift */; };
 		A5F5672B27840FD10079F288 /* ProjectHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5F5672A27840FD10079F288 /* ProjectHeaderView.swift */; };
 		A5F5672D278413630079F288 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A5F5672C278413630079F288 /* Colors.xcassets */; };
 /* End PBXBuildFile section */
@@ -34,10 +44,16 @@
 		A502CE9E277C5D390025BE75 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A502CEA0277C5D3C0025BE75 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A502CEA3277C5D3C0025BE75 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A51A3F7227AFA00B00A5072C /* ItemListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemListView.swift; sourceTree = "<group>"; };
+		A51A3F7427AFA0E400A5072C /* ProjectSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectSummaryView.swift; sourceTree = "<group>"; };
 		A521CDDB2786ADF300377E32 /* EditProjectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProjectView.swift; sourceTree = "<group>"; };
+		A540864927A780BE007DD140 /* Color-Additions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color-Additions.swift"; sourceTree = "<group>"; };
 		A541D804278177C7003D59B4 /* EditItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditItemView.swift; sourceTree = "<group>"; };
 		A541D80627817C4C003D59B4 /* ItemRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemRowView.swift; sourceTree = "<group>"; };
 		A541D80827817E99003D59B4 /* Binding-OnChange.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Binding-OnChange.swift"; sourceTree = "<group>"; };
+		A590E18627A2B4CA0040E878 /* Bundle-Decodable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Bundle-Decodable.swift"; sourceTree = "<group>"; };
+		A590E18827A2D8C10040E878 /* Award.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Award.swift; sourceTree = "<group>"; };
+		A590E18A27A2DA120040E878 /* AwardsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AwardsView.swift; sourceTree = "<group>"; };
 		A5915DBA277EE6BB00D94B4D /* DataController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataController.swift; sourceTree = "<group>"; };
 		A5915DBD277EE6D200D94B4D /* Main.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Main.xcdatamodel; sourceTree = "<group>"; };
 		A5915DBF277EE92500D94B4D /* TaskTime.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TaskTime.entitlements; sourceTree = "<group>"; };
@@ -47,6 +63,11 @@
 		A5915DC6277EEC6D00D94B4D /* ProjectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectsView.swift; sourceTree = "<group>"; };
 		A5915DC8277EECFF00D94B4D /* Item-CoreDataHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Item-CoreDataHelpers.swift"; sourceTree = "<group>"; };
 		A5915DCA277EED1500D94B4D /* Project-CoreDataHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Project-CoreDataHelpers.swift"; sourceTree = "<group>"; };
+		A5B34C0B27AAA81D00046B78 /* Localizable.stringsdict */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; path = Localizable.stringsdict; sourceTree = "<group>"; };
+		A5B34C0E27AAAC1E00046B78 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = "../../../../../../../Downloads/portfolio-i18n/en.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		A5B34C1027AAAD4B00046B78 /* hu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hu; path = "../../../../../../../Downloads/portfolio-i18n/hu.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		A5B34C1227AAAD6800046B78 /* hu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = hu; path = "../../../../../../../Downloads/portfolio-i18n/hu.lproj/Localizable.stringsdict"; sourceTree = "<group>"; };
+		A5E3821127A044D100255741 /* SelectSomethingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectSomethingView.swift; sourceTree = "<group>"; };
 		A5F5672A27840FD10079F288 /* ProjectHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectHeaderView.swift; sourceTree = "<group>"; };
 		A5F5672C278413630079F288 /* Colors.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Colors.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -86,18 +107,28 @@
 				A5915DC3277EEB9C00D94B4D /* Info.plist */,
 				A5915DBF277EE92500D94B4D /* TaskTime.entitlements */,
 				A502CE9C277C5D390025BE75 /* TaskTimeApp.swift */,
+				A51A3F7427AFA0E400A5072C /* ProjectSummaryView.swift */,
 				A502CE9E277C5D390025BE75 /* ContentView.swift */,
 				A541D804278177C7003D59B4 /* EditItemView.swift */,
+				A521CDDB2786ADF300377E32 /* EditProjectView.swift */,
 				A541D80827817E99003D59B4 /* Binding-OnChange.swift */,
 				A5915DC8277EECFF00D94B4D /* Item-CoreDataHelpers.swift */,
 				A5915DCA277EED1500D94B4D /* Project-CoreDataHelpers.swift */,
+				A5B34C0D27AAAC1E00046B78 /* Localizable.strings */,
+				A5B34C0B27AAA81D00046B78 /* Localizable.stringsdict */,
+				A5B34C1127AAAD6800046B78 /* Localizable.stringsdict */,
 				A5915DC4277EEC5B00D94B4D /* HomeView.swift */,
+				A51A3F7227AFA00B00A5072C /* ItemListView.swift */,
 				A5915DC6277EEC6D00D94B4D /* ProjectsView.swift */,
+				A540864927A780BE007DD140 /* Color-Additions.swift */,
+				A5E3821127A044D100255741 /* SelectSomethingView.swift */,
 				A500428B279D537900483A61 /* Sequence-Sorting.swift */,
 				A5F5672A27840FD10079F288 /* ProjectHeaderView.swift */,
 				A541D80627817C4C003D59B4 /* ItemRowView.swift */,
 				A5915DBA277EE6BB00D94B4D /* DataController.swift */,
-				A521CDDB2786ADF300377E32 /* EditProjectView.swift */,
+				A590E18827A2D8C10040E878 /* Award.swift */,
+				A590E18A27A2DA120040E878 /* AwardsView.swift */,
+				A590E18627A2B4CA0040E878 /* Bundle-Decodable.swift */,
 				A5915DBC277EE6D200D94B4D /* Main.xcdatamodeld */,
 				A502CEA0277C5D3C0025BE75 /* Assets.xcassets */,
 				A5F5672C278413630079F288 /* Colors.xcassets */,
@@ -129,6 +160,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = A502CEA7277C5D3C0025BE75 /* Build configuration list for PBXNativeTarget "TaskTime" */;
 			buildPhases = (
+				A5CEBEAC27D14CF900E351F9 /* SwiftLint */,
 				A502CE95277C5D390025BE75 /* Sources */,
 				A502CE96277C5D390025BE75 /* Frameworks */,
 				A502CE97277C5D390025BE75 /* Resources */,
@@ -164,6 +196,7 @@
 			knownRegions = (
 				en,
 				Base,
+				hu,
 			);
 			mainGroup = A502CE90277C5D390025BE75;
 			productRefGroup = A502CE9A277C5D390025BE75 /* Products */;
@@ -181,12 +214,36 @@
 			buildActionMask = 2147483647;
 			files = (
 				A5F5672D278413630079F288 /* Colors.xcassets in Resources */,
+				A5B34C0F27AAAC1E00046B78 /* Localizable.strings in Resources */,
 				A502CEA4277C5D3C0025BE75 /* Preview Assets.xcassets in Resources */,
 				A502CEA1277C5D3C0025BE75 /* Assets.xcassets in Resources */,
+				A5B34C0C27AAA81D00046B78 /* Localizable.stringsdict in Resources */,
+				A5B34C1327AAAD6800046B78 /* Localizable.stringsdict in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A5CEBEAC27D14CF900E351F9 /* SwiftLint */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = SwiftLint;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if which swiftlint >/dev/null; then\n  swiftlint\nelse\n  echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		A502CE95277C5D390025BE75 /* Sources */ = {
@@ -194,15 +251,22 @@
 			buildActionMask = 2147483647;
 			files = (
 				A5915DC7277EEC6D00D94B4D /* ProjectsView.swift in Sources */,
+				A51A3F7527AFA0E400A5072C /* ProjectSummaryView.swift in Sources */,
 				A502CE9F277C5D390025BE75 /* ContentView.swift in Sources */,
+				A590E18B27A2DA120040E878 /* AwardsView.swift in Sources */,
 				A5915DCB277EED1500D94B4D /* Project-CoreDataHelpers.swift in Sources */,
 				A5915DBB277EE6BB00D94B4D /* DataController.swift in Sources */,
+				A540864A27A780BE007DD140 /* Color-Additions.swift in Sources */,
 				A521CDDC2786ADF300377E32 /* EditProjectView.swift in Sources */,
 				A541D80727817C4C003D59B4 /* ItemRowView.swift in Sources */,
+				A5E3821227A044D100255741 /* SelectSomethingView.swift in Sources */,
+				A590E18927A2D8C10040E878 /* Award.swift in Sources */,
 				A5915DBE277EE6D200D94B4D /* Main.xcdatamodeld in Sources */,
 				A5F5672B27840FD10079F288 /* ProjectHeaderView.swift in Sources */,
 				A541D80927817E99003D59B4 /* Binding-OnChange.swift in Sources */,
 				A500428C279D537900483A61 /* Sequence-Sorting.swift in Sources */,
+				A590E18727A2B4CA0040E878 /* Bundle-Decodable.swift in Sources */,
+				A51A3F7327AFA00B00A5072C /* ItemListView.swift in Sources */,
 				A5915DC5277EEC5B00D94B4D /* HomeView.swift in Sources */,
 				A502CE9D277C5D390025BE75 /* TaskTimeApp.swift in Sources */,
 				A5915DC9277EECFF00D94B4D /* Item-CoreDataHelpers.swift in Sources */,
@@ -211,6 +275,26 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		A5B34C0D27AAAC1E00046B78 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A5B34C0E27AAAC1E00046B78 /* en */,
+				A5B34C1027AAAD4B00046B78 /* hu */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		A5B34C1127AAAD6800046B78 /* Localizable.stringsdict */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A5B34C1227AAAD6800046B78 /* hu */,
+			);
+			name = Localizable.stringsdict;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		A502CEA5277C5D3C0025BE75 /* Debug */ = {

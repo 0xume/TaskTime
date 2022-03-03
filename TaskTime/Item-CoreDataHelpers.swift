@@ -13,7 +13,7 @@ extension Item {
     }
 
     var itemTitle: String {
-        title ?? ""
+        title ?? NSLocalizedString("New Item", comment: "Create a new item")
     }
 
     var itemDetail: String {
@@ -23,7 +23,7 @@ extension Item {
     var itemCreationDate: Date {
         creationDate ?? Date()
     }
-    
+
     static var example: Item {
         let controller = DataController(inMemory: true)
         let viewContext = controller.container.viewContext
@@ -35,5 +35,4 @@ extension Item {
         item.creationDate = Date()
         return item
     }
-    
 }
