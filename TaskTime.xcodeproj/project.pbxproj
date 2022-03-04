@@ -12,6 +12,9 @@
 		A502CE9F277C5D390025BE75 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A502CE9E277C5D390025BE75 /* ContentView.swift */; };
 		A502CEA1277C5D3C0025BE75 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A502CEA0277C5D3C0025BE75 /* Assets.xcassets */; };
 		A502CEA4277C5D3C0025BE75 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A502CEA3277C5D3C0025BE75 /* Preview Assets.xcassets */; };
+		A50DFCFA27D2649600012CD8 /* Awards.json in Resources */ = {isa = PBXBuildFile; fileRef = A50DFCF827D2649600012CD8 /* Awards.json */; };
+		A50DFCFD27D264A600012CD8 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A50DFCFB27D264A600012CD8 /* Localizable.strings */; };
+		A50DFD0127D264B500012CD8 /* Localizable.stringsdict in Resources */ = {isa = PBXBuildFile; fileRef = A50DFCFF27D264B500012CD8 /* Localizable.stringsdict */; };
 		A51A3F7327AFA00B00A5072C /* ItemListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51A3F7227AFA00B00A5072C /* ItemListView.swift */; };
 		A51A3F7527AFA0E400A5072C /* ProjectSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51A3F7427AFA0E400A5072C /* ProjectSummaryView.swift */; };
 		A521CDDC2786ADF300377E32 /* EditProjectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A521CDDB2786ADF300377E32 /* EditProjectView.swift */; };
@@ -29,9 +32,6 @@
 		A5915DC7277EEC6D00D94B4D /* ProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5915DC6277EEC6D00D94B4D /* ProjectsView.swift */; };
 		A5915DC9277EECFF00D94B4D /* Item-CoreDataHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5915DC8277EECFF00D94B4D /* Item-CoreDataHelpers.swift */; };
 		A5915DCB277EED1500D94B4D /* Project-CoreDataHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5915DCA277EED1500D94B4D /* Project-CoreDataHelpers.swift */; };
-		A5B34C0C27AAA81D00046B78 /* Localizable.stringsdict in Resources */ = {isa = PBXBuildFile; fileRef = A5B34C0B27AAA81D00046B78 /* Localizable.stringsdict */; };
-		A5B34C0F27AAAC1E00046B78 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A5B34C0D27AAAC1E00046B78 /* Localizable.strings */; };
-		A5B34C1327AAAD6800046B78 /* Localizable.stringsdict in Resources */ = {isa = PBXBuildFile; fileRef = A5B34C1127AAAD6800046B78 /* Localizable.stringsdict */; };
 		A5E3821227A044D100255741 /* SelectSomethingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5E3821127A044D100255741 /* SelectSomethingView.swift */; };
 		A5F5672B27840FD10079F288 /* ProjectHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5F5672A27840FD10079F288 /* ProjectHeaderView.swift */; };
 		A5F5672D278413630079F288 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A5F5672C278413630079F288 /* Colors.xcassets */; };
@@ -44,6 +44,12 @@
 		A502CE9E277C5D390025BE75 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A502CEA0277C5D3C0025BE75 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A502CEA3277C5D3C0025BE75 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A50DFCF927D2649600012CD8 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = en; path = "../../../../../../../Downloads/portfolio-i18n/en.lproj/Awards.json"; sourceTree = "<group>"; };
+		A50DFCFC27D264A600012CD8 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = "../../../../../../../Downloads/portfolio-i18n/en.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		A50DFCFE27D264AB00012CD8 /* hu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hu; path = "../../../../../../../Downloads/portfolio-i18n/hu.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		A50DFD0027D264B500012CD8 /* hu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = hu; path = "../../../../../../../Downloads/portfolio-i18n/hu.lproj/Localizable.stringsdict"; sourceTree = "<group>"; };
+		A50DFD0227D264BC00012CD8 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = en; path = "../../../../../../../Downloads/portfolio-i18n/en.lproj/Localizable.stringsdict"; sourceTree = "<group>"; };
+		A50DFD0327D264C400012CD8 /* hu */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = hu; path = "../../../../../../../Downloads/portfolio-i18n/hu.lproj/Awards.json"; sourceTree = "<group>"; };
 		A51A3F7227AFA00B00A5072C /* ItemListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemListView.swift; sourceTree = "<group>"; };
 		A51A3F7427AFA0E400A5072C /* ProjectSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectSummaryView.swift; sourceTree = "<group>"; };
 		A521CDDB2786ADF300377E32 /* EditProjectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProjectView.swift; sourceTree = "<group>"; };
@@ -63,9 +69,6 @@
 		A5915DC6277EEC6D00D94B4D /* ProjectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectsView.swift; sourceTree = "<group>"; };
 		A5915DC8277EECFF00D94B4D /* Item-CoreDataHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Item-CoreDataHelpers.swift"; sourceTree = "<group>"; };
 		A5915DCA277EED1500D94B4D /* Project-CoreDataHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Project-CoreDataHelpers.swift"; sourceTree = "<group>"; };
-		A5B34C0B27AAA81D00046B78 /* Localizable.stringsdict */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; path = Localizable.stringsdict; sourceTree = "<group>"; };
-		A5B34C1027AAAD4B00046B78 /* hu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hu; path = "../../../../../../../Downloads/portfolio-i18n/hu.lproj/Localizable.strings"; sourceTree = "<group>"; };
-		A5B34C1227AAAD6800046B78 /* hu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = hu; path = "../../../../../../../Downloads/portfolio-i18n/hu.lproj/Localizable.stringsdict"; sourceTree = "<group>"; };
 		A5E3821127A044D100255741 /* SelectSomethingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectSomethingView.swift; sourceTree = "<group>"; };
 		A5F5672A27840FD10079F288 /* ProjectHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectHeaderView.swift; sourceTree = "<group>"; };
 		A5F5672C278413630079F288 /* Colors.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Colors.xcassets; sourceTree = "<group>"; };
@@ -113,10 +116,9 @@
 				A541D80827817E99003D59B4 /* Binding-OnChange.swift */,
 				A5915DC8277EECFF00D94B4D /* Item-CoreDataHelpers.swift */,
 				A5915DCA277EED1500D94B4D /* Project-CoreDataHelpers.swift */,
-				A5B34C0D27AAAC1E00046B78 /* Localizable.strings */,
-				A5B34C0B27AAA81D00046B78 /* Localizable.stringsdict */,
-				A5B34C1127AAAD6800046B78 /* Localizable.stringsdict */,
 				A5915DC4277EEC5B00D94B4D /* HomeView.swift */,
+				A50DFCFF27D264B500012CD8 /* Localizable.stringsdict */,
+				A50DFCFB27D264A600012CD8 /* Localizable.strings */,
 				A51A3F7227AFA00B00A5072C /* ItemListView.swift */,
 				A5915DC6277EEC6D00D94B4D /* ProjectsView.swift */,
 				A540864927A780BE007DD140 /* Color-Additions.swift */,
@@ -125,6 +127,7 @@
 				A5F5672A27840FD10079F288 /* ProjectHeaderView.swift */,
 				A541D80627817C4C003D59B4 /* ItemRowView.swift */,
 				A5915DBA277EE6BB00D94B4D /* DataController.swift */,
+				A50DFCF827D2649600012CD8 /* Awards.json */,
 				A590E18827A2D8C10040E878 /* Award.swift */,
 				A590E18A27A2DA120040E878 /* AwardsView.swift */,
 				A590E18627A2B4CA0040E878 /* Bundle-Decodable.swift */,
@@ -213,11 +216,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				A5F5672D278413630079F288 /* Colors.xcassets in Resources */,
-				A5B34C0F27AAAC1E00046B78 /* Localizable.strings in Resources */,
+				A50DFCFA27D2649600012CD8 /* Awards.json in Resources */,
 				A502CEA4277C5D3C0025BE75 /* Preview Assets.xcassets in Resources */,
+				A50DFCFD27D264A600012CD8 /* Localizable.strings in Resources */,
 				A502CEA1277C5D3C0025BE75 /* Assets.xcassets in Resources */,
-				A5B34C0C27AAA81D00046B78 /* Localizable.stringsdict in Resources */,
-				A5B34C1327AAAD6800046B78 /* Localizable.stringsdict in Resources */,
+				A50DFD0127D264B500012CD8 /* Localizable.stringsdict in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -276,18 +279,29 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXVariantGroup section */
-		A5B34C0D27AAAC1E00046B78 /* Localizable.strings */ = {
+		A50DFCF827D2649600012CD8 /* Awards.json */ = {
 			isa = PBXVariantGroup;
 			children = (
-				A5B34C1027AAAD4B00046B78 /* hu */,
+				A50DFCF927D2649600012CD8 /* en */,
+				A50DFD0327D264C400012CD8 /* hu */,
+			);
+			name = Awards.json;
+			sourceTree = "<group>";
+		};
+		A50DFCFB27D264A600012CD8 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A50DFCFC27D264A600012CD8 /* en */,
+				A50DFCFE27D264AB00012CD8 /* hu */,
 			);
 			name = Localizable.strings;
 			sourceTree = "<group>";
 		};
-		A5B34C1127AAAD6800046B78 /* Localizable.stringsdict */ = {
+		A50DFCFF27D264B500012CD8 /* Localizable.stringsdict */ = {
 			isa = PBXVariantGroup;
 			children = (
-				A5B34C1227AAAD6800046B78 /* hu */,
+				A50DFD0027D264B500012CD8 /* hu */,
+				A50DFD0227D264BC00012CD8 /* en */,
 			);
 			name = Localizable.stringsdict;
 			sourceTree = "<group>";
