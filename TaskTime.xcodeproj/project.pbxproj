@@ -64,7 +64,6 @@
 		A5915DC8277EECFF00D94B4D /* Item-CoreDataHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Item-CoreDataHelpers.swift"; sourceTree = "<group>"; };
 		A5915DCA277EED1500D94B4D /* Project-CoreDataHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Project-CoreDataHelpers.swift"; sourceTree = "<group>"; };
 		A5B34C0B27AAA81D00046B78 /* Localizable.stringsdict */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; path = Localizable.stringsdict; sourceTree = "<group>"; };
-		A5B34C0E27AAAC1E00046B78 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = "../../../../../../../Downloads/portfolio-i18n/en.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		A5B34C1027AAAD4B00046B78 /* hu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hu; path = "../../../../../../../Downloads/portfolio-i18n/hu.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		A5B34C1227AAAD6800046B78 /* hu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = hu; path = "../../../../../../../Downloads/portfolio-i18n/hu.lproj/Localizable.stringsdict"; sourceTree = "<group>"; };
 		A5E3821127A044D100255741 /* SelectSomethingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectSomethingView.swift; sourceTree = "<group>"; };
@@ -182,7 +181,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1300;
-				LastUpgradeCheck = 1300;
+				LastUpgradeCheck = 1330;
 				TargetAttributes = {
 					A502CE98277C5D390025BE75 = {
 						CreatedOnToolsVersion = 13.0;
@@ -280,7 +279,6 @@
 		A5B34C0D27AAAC1E00046B78 /* Localizable.strings */ = {
 			isa = PBXVariantGroup;
 			children = (
-				A5B34C0E27AAAC1E00046B78 /* en */,
 				A5B34C1027AAAD4B00046B78 /* hu */,
 			);
 			name = Localizable.strings;
@@ -301,6 +299,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
@@ -362,6 +361,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
