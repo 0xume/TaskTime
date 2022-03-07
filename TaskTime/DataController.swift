@@ -14,7 +14,6 @@ class DataController: ObservableObject {
     /// The lone CloudKit container used to store all  out data.
     let container: NSPersistentCloudKitContainer
 
-    
     /// Initializes a data controller, either in memory (for temporary use such as testing and previewing),
     /// or on permanent storage (for use in regular app runs.) Defaults to permanent storage.
     /// - Parameter inMemory: Whether to store this data in temporary memory or not.
@@ -35,7 +34,6 @@ class DataController: ObservableObject {
         }
     }
 
-    
     /// Creates example projects and items to make testing easier.
     /// - Throws: An NSError sent from calling save() on the NSManagedObjectContext.
     func createSampleData() throws {
@@ -73,7 +71,6 @@ class DataController: ObservableObject {
         return dataController
     }()
 
-    
     /// Saves out CoreData context if there are changes. This silently ignores
     /// any errors caused by saving, but this should be fine because our
     /// attributes are optional

@@ -8,10 +8,10 @@
 import SwiftUI
 
 struct ContentView: View {
-    @SceneStorage("selectedView") var selecredView: String?
+    @SceneStorage("selectedView") var selectedView: String?
 
     var body: some View {
-        TabView(selection: $selecredView) {
+        TabView(selection: $selectedView) {
             HomeView()
                 .tag(HomeView.tag)
                 .tabItem {
