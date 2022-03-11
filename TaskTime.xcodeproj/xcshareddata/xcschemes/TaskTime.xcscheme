@@ -49,6 +49,16 @@
                ReferencedContainer = "container:TaskTime.xcodeproj">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "A576403B27DB5CB0005F7F8E"
+               BuildableName = "TaskTimeUITests.xctest"
+               BlueprintName = "TaskTimeUITests"
+               ReferencedContainer = "container:TaskTime.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction

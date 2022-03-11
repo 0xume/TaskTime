@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "5C2A0417-D174-42F3-B1A1-013DDFBCA1CB"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "92CAE465-2515-49E9-8CE4-A1D82CF3A69D"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "TaskTimeTests/PerformanceTests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "12"
+            endingLineNumber = "12"
+            landmarkName = "testAwardCalculationPerformance()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "92CAE465-2515-49E9-8CE4-A1D82CF3A69D - 1d2622c668662ff6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "TaskTimeTests.PerformanceTests.testAwardCalculationPerformance() throws -&gt; ()"
+                  moduleName = "TaskTimeTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/andrewushakov/Desktop/Life/Coding/Swift%20Projects/My%20projects/TaskTime/TaskTimeTests/PerformanceTests.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "12"
+                  endingLineNumber = "12"
+                  offsetFromSymbolStart = "128">
+               </Location>
+               <Location
+                  uuid = "92CAE465-2515-49E9-8CE4-A1D82CF3A69D - 1d2622c668662ff6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "TaskTimeTests.PerformanceTests.testAwardCalculationPerformance() throws -&gt; ()"
+                  moduleName = "TaskTimeTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/andrewushakov/Desktop/Life/Coding/Swift%20Projects/My%20projects/TaskTime/TaskTimeTests/PerformanceTests.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "12"
+                  endingLineNumber = "12"
+                  offsetFromSymbolStart = "184">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
