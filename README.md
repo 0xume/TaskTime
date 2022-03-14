@@ -4,7 +4,7 @@ Once you added your project, you can create new tasks. Every project and task ca
 
 # Characteristics
 
-Tasktime is written using Xcode 13.3 and Swift 5.0. Use can easily get access to my app by opening TaskTime.xcworkspace
+Tasktime is written using Xcode 13.3 and Swift 5.6. Use can easily get access to my app by opening TaskTime.xcworkspace
 
 As far as I know the app is feature complete, but there are likely to be errors all over the place at least to begin with – if you hit problems, either building or running the app, please let me know.
 
